@@ -20,6 +20,35 @@ themes/
   ビルトインのテンプレート関数についてもこちらから振る舞いを変更できる。  
   https://zenn.dev/antez/articles/8e576daf822a84#functions.php
 
+### ページとファイル名の対応と優先順
+
+https://wordpress-web.and-ha.com/template-hierarchy/
+
+以下、抜粋
+
+#### 1. ホーム
+
+- home.php
+- index.php
+
+#### 2. カスタム投稿(一覧)
+
+- archive-[post_type].php
+- archive.php
+
+#### 3. 個別投稿(詳細)
+
+- single-[post_type].php
+- single.php
+
+#### 4. 固定
+
+- [任意].php
+- page-[slug].php
+- page-[ID].php
+- page.php
+
+
 ## テンプレート関数
 
 https://webgaku.net/jp/wordpress/template-tag/
